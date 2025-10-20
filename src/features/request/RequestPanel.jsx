@@ -56,7 +56,7 @@ const RequestPanel = () => {
   };
 
   return (
-    <div className="bg-gray-900 text-white p-6 rounded-2xl max-w-3xl mx-auto mt-10 shadow-xl space-y-6">
+    <div className="bg-gray-900 text-white p-6 rounded-2xl max-w-3xl mx-auto flex justify-center  flex-col shadow-xl space-y-6">
       <h2 className="text-2xl font-bold text-center">Postman Clone</h2>
 
       {/* Method + URL */}
